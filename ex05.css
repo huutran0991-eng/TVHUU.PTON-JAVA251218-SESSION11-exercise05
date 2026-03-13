@@ -1,0 +1,21 @@
+.bmi-table{
+    border-collapse: collapse;
+    width: 700px;
+    margin: 20px auto;
+    text-align: center;
+}
+.bmi-table th,
+.bmi-table td{
+    border: 1px solid #888;
+    padding: 10px;
+}
+/* header */
+.bmi-table th{
+    background-color: #c7d6db;
+    font-weight: bold;
+}
+/* first column */
+.type{
+    background-color: #f3e1d3;
+    text-align: left;
+}
